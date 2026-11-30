@@ -1,0 +1,85 @@
+{
+ "duration": 39.04,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "How does a fruit on a tree become a chocolate bar?",
+   "start": 0.4,
+   "end": 3.149
+  },
+  {
+   "i": 1,
+   "text": "Well, cacao pods grow right on the trunk,",
+   "start": 3.409,
+   "end": 5.619
+  },
+  {
+   "i": 2,
+   "text": "and inside are beans wrapped in sweet white pulp.",
+   "start": 6.139,
+   "end": 9.122
+  },
+  {
+   "i": 3,
+   "text": "The beans are piled up to ferment for up to a week,",
+   "start": 9.381,
+   "end": 12.181
+  },
+  {
+   "i": 4,
+   "text": "then dried in the sun and roasted.",
+   "start": 12.651,
+   "end": 14.617
+  },
+  {
+   "i": 5,
+   "text": "Their shells are cracked off, leaving little nibs,",
+   "start": 14.877,
+   "end": 17.707
+  },
+  {
+   "i": 6,
+   "text": "which get ground into a thick liquid called chocolate liquor.",
+   "start": 18.007,
+   "end": 21.244
+  },
+  {
+   "i": 7,
+   "text": "Mix in sugar, then stir it for hours, or even days,",
+   "start": 21.504,
+   "end": 24.854
+  },
+  {
+   "i": 8,
+   "text": "then carefully cool and warm it, so it snaps and shines.",
+   "start": 25.234,
+   "end": 28.709
+  },
+  {
+   "i": 9,
+   "text": "But here's the twist:",
+   "start": 28.969,
+   "end": 29.919
+  },
+  {
+   "i": 10,
+   "text": "a raw cacao bean tastes bitter,",
+   "start": 30.399,
+   "end": 32.439
+  },
+  {
+   "i": 11,
+   "text": "nothing like chocolate at all.",
+   "start": 32.729,
+   "end": 34.204
+  },
+  {
+   "i": 12,
+   "text": "So that bar in your hand? It started as a fruit on a tree.",
+   "start": 34.464,
+   "end": 37.88
+  }
+ ]
+}

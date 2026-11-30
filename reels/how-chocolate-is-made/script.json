@@ -1,0 +1,30 @@
+{
+  "title": "How Is Chocolate Made?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "UC Berkeley Botanical Garden, 'Does Chocolate Grow On Trees?' and Wikipedia 'Theobroma cacao' (cauliflory: flowers and pods grow directly from the trunk and older branches; seeds sit in a sweet white pulp)",
+    "International Cocoa Organization (ICCO), 'Harvesting & Post-harvest' (beans and pulp are heaped or boxed to ferment, about 2-8 days depending on bean type, then dried, often in the sun)",
+    "Britannica, 'How Is Chocolate Made?' and HowStuffWorks 'How Chocolate Works' (roasting; winnowing cracks shells off leaving nibs; nibs are ground into chocolate liquor; conching from about 4 hours up to 72 hours; tempering by controlled heating and cooling sets the cocoa butter crystals for snap and gloss)",
+    "Institute of Food Technologists, 'Understanding the chemistry and evolution of chocolate flavor' and Penn State (2022) roasting study (raw cocoa beans are bitter and astringent and lack chocolate flavor; it develops through fermentation and roasting)"
+  ],
+  "lines": [
+    { "text": "How does a fruit on a tree become a chocolate bar?", "caps": "HOW DOES A *FRUIT | ON A *TREE | BECOME *CHOCOLATE?" },
+    { "text": "Well, cacao pods grow right on the trunk,", "caps": "WELL, CACAO *PODS | RIGHT ON THE *TRUNK" },
+    { "text": "and inside are beans wrapped in sweet white pulp.", "caps": "AND *INSIDE | ARE *BEANS | SWEET WHITE *PULP" },
+    { "text": "The beans are piled up to ferment for up to a week,", "caps": "THE BEANS ARE *PILED | TO *FERMENT | UP TO A *WEEK" },
+    { "text": "then dried in the sun and roasted.", "caps": "THEN *DRIED | IN THE *SUN | AND *ROASTED" },
+    { "text": "Their shells are cracked off, leaving little nibs,", "caps": "SHELLS *CRACKED OFF | LITTLE *NIBS" },
+    { "text": "which get ground into a thick liquid called chocolate liquor.", "caps": "*GROUND INTO | A THICK *LIQUID | CHOCOLATE *LIQUOR" },
+    { "text": "Mix in sugar, then stir it for hours, or even days,", "caps": "MIX IN *SUGAR | STIR IT FOR *HOURS | OR EVEN *DAYS" },
+    { "text": "then carefully cool and warm it, so it snaps and shines.", "caps": "THEN *COOL | AND *WARM IT | SO IT *SNAPS | AND *SHINES" },
+    { "text": "But here's the twist:", "caps": "BUT *HERE'S | THE *TWIST" },
+    { "text": "a raw cacao bean tastes bitter,", "caps": "A RAW CACAO *BEAN | TASTES *BITTER" },
+    { "text": "nothing like chocolate at all.", "caps": "NOTHING *LIKE | *CHOCOLATE" },
+    { "text": "So that bar in your hand? It started as a fruit on a tree.", "caps": "SO THAT *BAR | IN YOUR *HAND? | IT STARTED AS A *FRUIT | ON A *TREE" }
+  ]
+}
