@@ -4,14 +4,15 @@ For a Claude Code session running on a computer with a graphics card. Goal: re-r
 `reels/how-a-3d-printer-works` at full quality (it was made in a cloud sandbox without a GPU, at 60% resolution, 24 fps).
 
 ## 1. One-time setup
-1. The faceless-shorts skill must be installed at `~/.claude/skills/faceless-shorts/` (unzip the skill zip the owner has).
-2. `bash ~/.claude/skills/faceless-shorts/scripts/setup.sh` until it prints **All set** (Node 22+, ffmpeg, Chrome, Python 3.10+,
+1. The faceless-shorts skill ships in this repo at `.claude/skills/faceless-shorts/`, so a Claude Code session opened in the
+   repo loads it automatically. No zip needed.
+2. From the repo root: `bash .claude/skills/faceless-shorts/scripts/setup.sh` until it prints **All set** (Node 22+, ffmpeg, Chrome, Python 3.10+,
    ~1 GB of voice/Whisper models). Install anything missing the official way; ask the owner before anything needing a password.
 
 ## 2. Re-render the 3D printer reel
 From `reels/how-a-3d-printer-works/`:
 ```
-S=~/.claude/skills/faceless-shorts/scripts
+S=../../.claude/skills/faceless-shorts/scripts
 $S/py $S/voice.py . && $S/py $S/words.py .      # narration.wav is not in git; regenerate it (same script)
 node tools/capture.mjs check                     # must print CHECK OK
 node tools/capture.mjs cues && $S/py tools/mix.py .
