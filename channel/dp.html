@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:'Inter';font-weight:900;src:url('../reels/how-a-laptop-is-made/fonts/Inter-Black.otf')}body{margin:0;background:#111}canvas{display:block}</style></head>
+<body><canvas id="cv" width="1080" height="1080"></canvas>
+<script type="module">
+import { setCtx, ctx, C, circle, ell, rr, line } from '../reels/how-a-laptop-is-made/src/core/lib.js';
+import * as K from '../reels/how-a-laptop-is-made/src/core/kit.js';
+const cv = document.getElementById('cv'); setCtx(cv.getContext('2d'));
+const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const V = {
+  // A: the signature: a laptop crumbling into sand, on yellow
+  a() { ctx.fillStyle = C.yellow; ctx.fillRect(0, 0, 1080, 1080);
+    ctx.save(); ctx.beginPath(); ctx.rect(0, 0, 1080, 520); ctx.clip(); K.laptop(540, 600, 1.2); ctx.restore();
+    for (let i = 0; i < 60; i++) { const x = 540 + (rnd(i) - 0.5) * 560, y = 520 + rnd(i + 9) * 260; circle(x, y, 9 + rnd(i + 3) * 5, i % 3 ? C.sand : C.sandShade); }
+    K.sandPile(540, 900, 1.9, 1); },
+  // B: the hero holding the laptop, cream room
+  b() { ctx.fillStyle = C.bg; ctx.fillRect(0, 0, 1080, 1080); ctx.fillStyle = C.floor; ctx.fillRect(0, 930, 1080, 200);
+    K.man({ x: 540, y: 760, s: 1.05, arm: K.ARM.hold, mouth: 'grin', brow: 0.5, front: () => K.laptop(0, 40, 0.62) }); },
+  // C: x-ray chip under a magnifier, navy
+  c() { ctx.fillStyle = C.navy; ctx.fillRect(0, 0, 1080, 1080);
+    ctx.strokeStyle = C.cyan; ctx.globalAlpha = 0.08; ctx.lineWidth = 2; for (let x = 0; x <= 1080; x += 90) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 1080); ctx.stroke(); ctx.beginPath(); ctx.moveTo(0, x); ctx.lineTo(1080, x); ctx.stroke(); } ctx.globalAlpha = 1;
+    K.chip(500, 500, 2.3);
+    K.magnifier(600, 560, 250, () => { ctx.fillStyle = C.xnavy; ctx.fillRect(300, 260, 600, 600); for (let y = 320; y < 820; y += 34) line([[340, y], [860, y]], C.cyan, 10); for (let x = 360; x < 860; x += 90) { line([[x, 300], [x, 820]], C.cyan, 6); for (let y = 320; y < 820; y += 68) circle(x, y, 9, C.white); } for (let k = 0; k < 6; k++) line([[400 + k * 70, 354 + k * 68], [450 + k * 70, 354 + k * 68]], C.yellow, 10); }); },
+};
+window.render = (k) => { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; V[k](); return cv.toDataURL('image/png'); };
+window.ready = true;
+</script></body></html>

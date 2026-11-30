@@ -1,0 +1,32 @@
+{
+  "title": "How Is a Laptop Made?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Intel, 'From Sand to Silicon: The Making of a Microchip' (quartz sand is refined into electronic-grade silicon, grown into a single-crystal ingot and sliced into wafers; patterns are printed with light by photolithography)",
+    "SEMI / ISO 14644-1 cleanroom classes (chip fabs run ISO class 1-5 cleanrooms; hospital operating rooms are typically ISO 7, far less clean)",
+    "IEEE Spectrum, 'The State of the Transistor in 3 Charts' (laptop processors carry billions to tens of billions of transistors)",
+    "IPC / SMT industry references on pick-and-place and reflow soldering (robots place surface-mount parts; a reflow oven melts solder paste to bond them); laptop mainboards carry well over a thousand components",
+    "Apple, MacBook unibody design (enclosure machined from a single block of aluminum); many premium laptops use CNC-machined aluminum cases",
+    "TSMC / IEEE IRDS: leading-edge chips have metal lines a few tens of nanometres wide or less; a human hair is about 70,000-80,000 nm wide (thousands of times thicker)"
+  ],
+  "lines": [
+    { "text": "How do you turn a pile of sand into a laptop?", "caps": "HOW DO *YOU | TURN *SAND | INTO A *LAPTOP?" },
+    { "text": "Well, first the sand is melted and purified into super pure silicon,", "caps": "WELL, *FIRST | THE SAND IS *MELTED | SUPER PURE *SILICON" },
+    { "text": "which grows into a giant crystal that's sliced into wafers.", "caps": "A GIANT *CRYSTAL | *SLICED INTO | THIN *WAFERS" },
+    { "text": "Then, in rooms cleaner than a hospital,", "caps": "THEN, IN *ROOMS | *CLEANER THAN | A *HOSPITAL" },
+    { "text": "machines use light to print billions of tiny switches onto every chip.", "caps": "MACHINES USE *LIGHT | TO *PRINT | *BILLIONS OF | TINY *SWITCHES" },
+    { "text": "Next, robots place over a thousand parts on the motherboard,", "caps": "NEXT, *ROBOTS | PLACE OVER A *THOUSAND | PARTS ON THE *BOARD" },
+    { "text": "and an oven melts the solder to lock them in.", "caps": "AND AN *OVEN | MELTS THE *SOLDER | TO *LOCK THEM IN" },
+    { "text": "The case is often carved from solid aluminum,", "caps": "THE *CASE IS | OFTEN *CARVED | FROM SOLID *ALUMINUM" },
+    { "text": "then the screen, battery and keyboard click into place.", "caps": "THEN THE *SCREEN | *BATTERY AND | *KEYBOARD | *CLICK!" },
+    { "text": "But here's the wild part:", "caps": "BUT *HERE'S | THE *WILD PART" },
+    { "text": "the tiniest wires on that chip", "caps": "THE *TINIEST | *WIRES ON THAT CHIP" },
+    { "text": "are thousands of times thinner than a hair.", "caps": "*THOUSANDS OF TIMES | *THINNER | THAN A *HAIR" },
+    { "text": "So that laptop you're holding? It started as sand.", "caps": "SO THAT *LAPTOP | YOU'RE *HOLDING? | IT *STARTED | AS *SAND" }
+  ]
+}
