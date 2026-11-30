@@ -8,7 +8,7 @@ faceless-shorts skill (Inside Out style): script, local Kokoro voice, Whisper wo
 - `channel/`: profile picture options, bio, display name.
 - `published.md`: what went out, and when.
 
-Videos are not stored in git (they're rebuilt from source). Keep finished MP4s in Google Drive or attach them to a GitHub Release.
+Videos are not stored in git (they're rebuilt from source). Finished MP4s live on the `media` branch (their raw links are what Buffer posts from).
 
 ## Rebuild a reel
 From `reels/<topic>/`, with the skill installed (`bash ~/.claude/skills/faceless-shorts/scripts/setup.sh`):

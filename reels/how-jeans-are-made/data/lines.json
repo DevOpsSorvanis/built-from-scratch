@@ -1,0 +1,85 @@
+{
+ "duration": 41.883,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "How does a fluffy cotton plant become your favorite jeans?",
+   "start": 0.4,
+   "end": 3.745
+  },
+  {
+   "i": 1,
+   "text": "First, the cotton is picked, cleaned and spun into yarn,",
+   "start": 4.005,
+   "end": 7.515
+  },
+  {
+   "i": 2,
+   "text": "and then that yarn takes a bath in indigo dye.",
+   "start": 8.035,
+   "end": 10.761
+  },
+  {
+   "i": 3,
+   "text": "But here's the weird part: it comes out green,",
+   "start": 11.021,
+   "end": 13.941
+  },
+  {
+   "i": 4,
+   "text": "and only turns blue when it hits the air.",
+   "start": 14.121,
+   "end": 16.4
+  },
+  {
+   "i": 5,
+   "text": "So it's dipped again and again to get darker.",
+   "start": 16.66,
+   "end": 19.14
+  },
+  {
+   "i": 6,
+   "text": "Then the blue threads are woven across plain white ones,",
+   "start": 19.4,
+   "end": 22.5
+  },
+  {
+   "i": 7,
+   "text": "which is why the inside of your jeans is lighter.",
+   "start": 22.95,
+   "end": 25.736
+  },
+  {
+   "i": 8,
+   "text": "The fabric is cut, sewn, and punched with metal rivets,",
+   "start": 25.996,
+   "end": 29.416
+  },
+  {
+   "i": 9,
+   "text": "an idea from eighteen seventy-three to stop pockets ripping.",
+   "start": 29.486,
+   "end": 33.51
+  },
+  {
+   "i": 10,
+   "text": "And the dye never reaches the middle of each thread,",
+   "start": 33.77,
+   "end": 36.1
+  },
+  {
+   "i": 11,
+   "text": "so when your jeans fade,",
+   "start": 36.61,
+   "end": 38.02
+  },
+  {
+   "i": 12,
+   "text": "that's the white cotton finally peeking through.",
+   "start": 38.32,
+   "end": 40.723
+  }
+ ]
+}

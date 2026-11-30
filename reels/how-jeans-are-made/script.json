@@ -1,0 +1,31 @@
+{
+  "title": "How Are Jeans Made?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Cotton Incorporated, 'Denim Fabric Manufacturing' (ISP 1010): cotton is spun into yarn; the warp yarns are dyed with indigo, the filling (weft) is left undyed; indigo is applied in its reduced (leuco) form and turns blue by oxidizing in air ('skying'), in repeated dips",
+    "Wikipedia, 'Denim': warp-faced twill; one side is dominated by blue warp threads, the other by white weft threads (the inside is lighter)",
+    "Denimhunters, 'Why denim fades' and Wikipedia, 'Ring dyeing': indigo coats the outside of each yarn and doesn't reach the core, so wear exposes the white core (fading)",
+    "Indigo vat chemistry (USU Extension, 'Dyeing with Japanese Indigo'; Botanical Colors indigo FAQ): reduced indigo is yellow-green; fiber comes out of the vat green and turns blue as air oxidizes it; dark shades need several dips with airing between",
+    "US National Archives, 'Forever in Blue Jeans... and in Court' and HISTORY.com: Jacob Davis and Levi Strauss received patent 139,121 on May 20, 1873 for metal rivets at pocket corners to prevent the seams ripping"
+  ],
+  "lines": [
+    { "text": "How does a fluffy cotton plant become your favorite jeans?", "caps": "HOW DOES *FLUFFY | *COTTON | BECOME YOUR *JEANS?" },
+    { "text": "First, the cotton is picked, cleaned and spun into yarn,", "caps": "FIRST, COTTON IS *PICKED | *CLEANED AND | *SPUN INTO YARN" },
+    { "text": "and then that yarn takes a bath in indigo dye.", "caps": "THEN THE *YARN | TAKES A *BATH | IN *INDIGO" },
+    { "text": "But here's the weird part: it comes out green,", "caps": "BUT HERE'S THE *WEIRD | PART: IT *COMES | OUT *GREEN" },
+    { "text": "and only turns blue when it hits the air.", "caps": "AND ONLY TURNS *BLUE | WHEN IT *HITS | THE *AIR" },
+    { "text": "So it's dipped again and again to get darker.", "caps": "SO IT'S *DIPPED | AGAIN AND *AGAIN | TO GET *DARKER" },
+    { "text": "Then the blue threads are woven across plain white ones,", "caps": "THEN THE *BLUE THREADS | ARE *WOVEN | ACROSS PLAIN *WHITE" },
+    { "text": "which is why the inside of your jeans is lighter.", "caps": "WHICH IS *WHY | THE *INSIDE | IS *LIGHTER" },
+    { "text": "The fabric is cut, sewn, and punched with metal rivets,", "caps": "THE FABRIC IS *CUT | *SEWN, AND | PUNCHED WITH *RIVETS" },
+    { "text": "an idea from eighteen seventy-three to stop pockets ripping.", "caps": "AN IDEA FROM *1873 | TO STOP *POCKETS | *RIPPING" },
+    { "text": "And the dye never reaches the middle of each thread,", "caps": "AND THE DYE *NEVER | REACHES THE *MIDDLE | OF EACH *THREAD" },
+    { "text": "so when your jeans fade,", "caps": "SO WHEN *YOUR | JEANS *FADE" },
+    { "text": "that's the white cotton finally peeking through.", "caps": "THAT'S THE WHITE *COTTON | *PEEKING THROUGH" }
+  ]
+}
