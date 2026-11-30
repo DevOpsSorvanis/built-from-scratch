@@ -1,0 +1,91 @@
+{
+ "duration": 43.133,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "How does tree sap turn into a car tire?",
+   "start": 0.4,
+   "end": 2.629
+  },
+  {
+   "i": 1,
+   "text": "Well, it starts as a milky white sap called latex,",
+   "start": 2.889,
+   "end": 5.869
+  },
+  {
+   "i": 2,
+   "text": "tapped straight from the bark of rubber trees.",
+   "start": 6.289,
+   "end": 8.668
+  },
+  {
+   "i": 3,
+   "text": "Then a giant mixer blends it with synthetic rubber, oil and chemicals,",
+   "start": 8.928,
+   "end": 13.328
+  },
+  {
+   "i": 4,
+   "text": "and the dough gets rolled into long sheets and strips,",
+   "start": 13.748,
+   "end": 16.708
+  },
+  {
+   "i": 5,
+   "text": "which get wrapped around a spinning drum",
+   "start": 17.118,
+   "end": 19.316
+  },
+  {
+   "i": 6,
+   "text": "with fabric, steel belts and two rings of steel wire.",
+   "start": 19.316,
+   "end": 22.939
+  },
+  {
+   "i": 7,
+   "text": "That soft green tire goes into a hot mold,",
+   "start": 23.199,
+   "end": 25.999
+  },
+  {
+   "i": 8,
+   "text": "where a hot balloon inflates inside, pressing the tread into the rubber.",
+   "start": 26.449,
+   "end": 30.619
+  },
+  {
+   "i": 9,
+   "text": "But here's the weird part:",
+   "start": 30.879,
+   "end": 32.049
+  },
+  {
+   "i": 10,
+   "text": "the first tires were actually white.",
+   "start": 32.509,
+   "end": 34.423
+  },
+  {
+   "i": 11,
+   "text": "Adding carbon black turned them black,",
+   "start": 34.683,
+   "end": 36.563
+  },
+  {
+   "i": 12,
+   "text": "and made them last way longer.",
+   "start": 36.923,
+   "end": 38.494
+  },
+  {
+   "i": 13,
+   "text": "So that black tire? It started as white tree sap.",
+   "start": 38.754,
+   "end": 41.973
+  }
+ ]
+}

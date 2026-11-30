@@ -1,0 +1,75 @@
+{
+  "title": "How Is a Car Tire Made?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "SlashGear, 'More Than Just Rubber: What Are Tires Made Of?' (natural rubber is refined from the pale latex extracted from the bark of rubber trees; carbon black dramatically increases wear resistance)",
+    "Michelin Tire Digest, 'An unknown object: the tire' (tires blend natural and synthetic rubber, steel cords, textile plies and chemicals)",
+    "Wikipedia, 'Tire manufacturing' (compound mixing, milling/extrusion into sheets and strips, components assembled on a tire building drum into a green tire, cured in a heated mould with an inflated bladder that presses the tread pattern in)",
+    "Continental, 'Tire production' (steel cord belts, textile plies and bead cores made from ring-shaped steel wires)",
+    "Mental Floss / The Drive / Goodyear, 'Why are tires black?' (natural rubber is off-white and early tires were white; carbon black, adopted around World War I, turned tires black and made them far more durable)",
+    "Jalopnik, 'Here's Why Tires Are Black' (natural rubber is off-white and the first tires were white; carbon black, widely adopted around World War I, made tires black and far more durable)"
+  ],
+  "lines": [
+    {
+      "text": "How does tree sap turn into a car tire?",
+      "caps": "HOW DOES *TREE SAP | *TURN INTO | A CAR *TIRE?"
+    },
+    {
+      "text": "Well, it starts as a milky white sap called latex,",
+      "caps": "WELL, IT *STARTS | MILKY *WHITE SAP | CALLED *LATEX"
+    },
+    {
+      "text": "tapped straight from the bark of rubber trees.",
+      "caps": "*TAPPED STRAIGHT | FROM THE *BARK | OF RUBBER *TREES"
+    },
+    {
+      "text": "Then a giant mixer blends it with synthetic rubber, oil and chemicals,",
+      "caps": "A GIANT *MIXER | *SYNTHETIC RUBBER | OIL AND *CHEMICALS"
+    },
+    {
+      "text": "and the dough gets rolled into long sheets and strips,",
+      "caps": "AND THE *DOUGH | GETS *ROLLED | INTO *SHEETS"
+    },
+    {
+      "text": "which get wrapped around a spinning drum",
+      "caps": "*WRAPPED AROUND | A SPINNING *DRUM"
+    },
+    {
+      "text": "with fabric, steel belts and two rings of steel wire.",
+      "caps": "WITH *FABRIC | STEEL *BELTS | TWO STEEL *RINGS"
+    },
+    {
+      "text": "That soft green tire goes into a hot mold,",
+      "caps": "THAT *SOFT | *GREEN TIRE | INTO A HOT *MOLD"
+    },
+    {
+      "text": "where a hot balloon inflates inside, pressing the tread into the rubber.",
+      "caps": "WHERE A HOT *BALLOON | INFLATES *INSIDE | PRESSING THE *TREAD"
+    },
+    {
+      "text": "But here's the weird part:",
+      "caps": "BUT *HERE'S | THE *WEIRD PART"
+    },
+    {
+      "text": "the first tires were actually white.",
+      "caps": "THE *FIRST TIRES | WERE *WHITE"
+    },
+    {
+      "text": "Adding carbon black turned them black,",
+      "caps": "ADDING CARBON *BLACK | TURNED THEM *BLACK"
+    },
+    {
+      "text": "and made them last way longer.",
+      "caps": "AND *MADE THEM | LAST WAY *LONGER"
+    },
+    {
+      "text": "So that black tire? It started as white tree sap.",
+      "caps": "SO THAT *BLACK TIRE? | IT *STARTED | AS *WHITE | TREE *SAP"
+    }
+  ]
+}
