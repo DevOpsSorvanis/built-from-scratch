@@ -13,7 +13,7 @@ faceless-shorts skill (Inside Out style): script, local Kokoro voice, Whisper wo
 Videos are not stored in git (they're rebuilt from source). Finished MP4s live on the `media` branch (their raw links are what Buffer posts from).
 
 ## Rebuild a reel
-From `reels/<topic>/`, with the skill installed (`bash ~/.claude/skills/faceless-shorts/scripts/setup.sh`):
+From `reels/<topic>/`, after running the skill setup once from the repo root (`bash .claude/skills/faceless-shorts/scripts/setup.sh`):
 ```
 S=../../.claude/skills/faceless-shorts/scripts
 $S/py $S/voice.py . && $S/py $S/words.py .
