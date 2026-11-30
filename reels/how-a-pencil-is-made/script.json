@@ -1,0 +1,74 @@
+{
+  "title": "How Is a Pencil Made?",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Britannica Kids, 'Pencil' (https://kids.britannica.com/students/article/pencil/276344): pencil 'lead' is graphite mixed with clay; more clay = harder; leads are fired, slats grooved, leads laid in, a second slat glued on, then cut into pencils",
+    "HowStuffWorks, 'How Are Pencils Made?' (https://science.howstuffworks.com/innovation/science-questions/question465.htm): graphite + clay + water, extruded into thin rods, cut, baked in a kiln; cedar slats sandwich the leads and are glued, shaped and cut",
+    "NPR, 'Origin of Pencil Lead' (2016, https://www.npr.org/sections/ed/2016/10/11/492999969/origin-of-pencil-lead): there has never been lead in pencils; it's graphite, a form of carbon",
+    "Wikipedia, 'Pencil' (https://en.wikipedia.org/wiki/Pencil): most wooden pencils use incense-cedar; finished pencils are painted and many carry an eraser held by a metal ferrule",
+    "NPR, 'To Kill a Mockingbird Puts No. 2 Pencil to the Test' (2007, https://www.npr.org/2007/06/09/10905984/to-kill-a-mockingbird-puts-no-2-pencil-to-the-test) and Discover, 'Discover Proven Wrong: One Pencil Can Write a Book': Keith Eldred hand-copied the whole novel (100,388 words) with one Ticonderoga No. 2 and still had a stub about 1.2 inches long"
+  ],
+  "lines": [
+    {
+      "text": "What's actually inside your pencil?",
+      "caps": "WHAT'S *ACTUALLY | INSIDE YOUR *PENCIL?"
+    },
+    {
+      "text": "Well, it's not lead at all, it's graphite, a form of carbon,",
+      "caps": "WELL, NOT *LEAD | *GRAPHITE | A FORM OF *CARBON"
+    },
+    {
+      "text": "which is ground into powder and mixed with clay.",
+      "caps": "GROUND INTO *POWDER | MIXED WITH *CLAY"
+    },
+    {
+      "text": "More clay makes it harder, more graphite makes it darker.",
+      "caps": "MORE CLAY, *HARDER | MORE GRAPHITE, *DARKER"
+    },
+    {
+      "text": "That paste gets squeezed into thin strings",
+      "caps": "THAT *PASTE | SQUEEZED INTO *STRINGS"
+    },
+    {
+      "text": "and baked hard in a super hot kiln.",
+      "caps": "AND *BAKED HARD | SUPER HOT *KILN"
+    },
+    {
+      "text": "Meanwhile, cedar wood is cut into grooved slats,",
+      "caps": "MEANWHILE, *CEDAR | CUT INTO *GROOVED | *SLATS"
+    },
+    {
+      "text": "the leads go in, and a second slat is glued on top.",
+      "caps": "THE LEADS GO *IN | A SECOND *SLAT | GLUED ON *TOP"
+    },
+    {
+      "text": "Then the sandwich is sliced into pencils,",
+      "caps": "THE *SANDWICH | *SLICED INTO | *PENCILS"
+    },
+    {
+      "text": "painted and topped with a metal band and eraser.",
+      "caps": "*PAINTED | A METAL *BAND | AND *ERASER"
+    },
+    {
+      "text": "But here's the crazy part:",
+      "caps": "BUT *HERE'S | THE *CRAZY PART"
+    },
+    {
+      "text": "one man copied an entire novel with a single pencil,",
+      "caps": "ONE MAN *COPIED | AN ENTIRE *NOVEL | SINGLE *PENCIL"
+    },
+    {
+      "text": "over a hundred thousand words, and it still wasn't used up.",
+      "caps": "OVER *100,000 | *WORDS | STILL NOT *USED UP"
+    },
+    {
+      "text": "So that pencil? It's carbon, clay and a tree.",
+      "caps": "SO THAT *PENCIL? | IT'S *CARBON | CLAY AND A *TREE"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+ "duration": 42.722,
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "What's actually inside your pencil?",
+   "start": 0.4,
+   "end": 2.259
+  },
+  {
+   "i": 1,
+   "text": "Well, it's not lead at all, it's graphite, a form of carbon,",
+   "start": 2.519,
+   "end": 6.059
+  },
+  {
+   "i": 2,
+   "text": "which is ground into powder and mixed with clay.",
+   "start": 6.269,
+   "end": 8.723
+  },
+  {
+   "i": 3,
+   "text": "More clay makes it harder, more graphite makes it darker.",
+   "start": 8.983,
+   "end": 12.15
+  },
+  {
+   "i": 4,
+   "text": "That paste gets squeezed into thin strings",
+   "start": 12.41,
+   "end": 14.61
+  },
+  {
+   "i": 5,
+   "text": "and baked hard in a super hot kiln.",
+   "start": 14.82,
+   "end": 16.984
+  },
+  {
+   "i": 6,
+   "text": "Meanwhile, cedar wood is cut into grooved slats,",
+   "start": 17.244,
+   "end": 19.944
+  },
+  {
+   "i": 7,
+   "text": "the leads go in, and a second slat is glued on top.",
+   "start": 20.344,
+   "end": 23.643
+  },
+  {
+   "i": 8,
+   "text": "Then the sandwich is sliced into pencils,",
+   "start": 23.903,
+   "end": 26.123
+  },
+  {
+   "i": 9,
+   "text": "painted and topped with a metal band and eraser.",
+   "start": 26.563,
+   "end": 29.347
+  },
+  {
+   "i": 10,
+   "text": "But here's the crazy part:",
+   "start": 29.607,
+   "end": 30.817
+  },
+  {
+   "i": 11,
+   "text": "one man copied an entire novel with a single pencil,",
+   "start": 31.457,
+   "end": 34.687
+  },
+  {
+   "i": 12,
+   "text": "over a hundred thousand words, and it still wasn't used up.",
+   "start": 35.057,
+   "end": 38.587
+  },
+  {
+   "i": 13,
+   "text": "So that pencil? It's carbon, clay and a tree.",
+   "start": 38.847,
+   "end": 41.562
+  }
+ ]
+}
