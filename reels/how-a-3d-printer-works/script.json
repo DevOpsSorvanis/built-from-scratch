@@ -1,0 +1,30 @@
+{
+  "title": "How Does a 3D Printer Work?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Wikipedia, 'Fused filament fabrication' https://en.wikipedia.org/wiki/Fused_filament_fabrication (a stepper-driven feeder pushes thermoplastic filament into a heated hot end; the melt is extruded through a nozzle and laid down layer by layer from a sliced digital model)",
+    "MatterHackers, 'Anatomy of a 3D Printer' https://www.matterhackers.com/articles/anatomy-of-a-3d-printer (slicer software turns a 3D model into layer-by-layer printer instructions; stepper motors move the nozzle and bed)",
+    "TWI Global, 'What is PLA?' https://www.twi-global.com/technical-knowledge/faqs/what-is-pla (PLA is made from fermented plant starch such as corn starch or sugarcane)",
+    "Prusa Knowledge Base, 'PLA' https://help.prusa3d.com/article/pla_2062 and MatterHackers PLA guide (PLA prints at roughly 190-220 C)",
+    "Prusa Knowledge Base, 'Layers and perimeters' https://help.prusa3d.com/article/layers-and-perimeters_1748 and Prusa blog on nozzle diameters (0.4 mm is the default nozzle on most printers; 0.20 mm is the standard layer height)",
+    "Wevolver, 'Infill percentage for 3D printing' https://www.wevolver.com/article/infill-percentage-for-3d-printing-what-you-need-to-know and BCN3D slicing guide (most slicers default to about 20% infill, so the interior is roughly 80% empty; honeycomb is a common infill pattern)"
+  ],
+  "lines": [
+    { "text": "How does a three D printer turn plastic into almost anything?", "caps": "*How does a | 3D *printer | turn *plastic | into *anything?" },
+    { "text": "Well, first, software slices your design into hundreds of thin layers.", "caps": "Well, *first | software *slices | your *design | *hundreds of layers" },
+    { "text": "Then a motor feeds in a thread of plastic, often made from corn,", "caps": "Then a *motor | feeds a *thread | often made from *corn" },
+    { "text": "into a nozzle heated to about two hundred degrees Celsius,", "caps": "into a *nozzle | about *200 degrees" },
+    { "text": "where it melts, and squeezes out of a tiny hole.", "caps": "where it *melts | and *squeezes out | a *tiny hole" },
+    { "text": "Motors steer that nozzle left, right, forward and back,", "caps": "*Motors steer it | left, *right | *forward and back" },
+    { "text": "drawing one layer, then rising to draw the next.", "caps": "drawing one *layer | then *rising | to draw the *next" },
+    { "text": "But here's the surprising part:", "caps": "But *here's | the *surprising part" },
+    { "text": "the inside usually isn't solid at all.", "caps": "the *inside | usually isn't *solid" },
+    { "text": "It's a honeycomb that's often eighty percent air.", "caps": "It's a *honeycomb | often *80% air" },
+    { "text": "So that part you're holding? It started as a thread of plastic.", "caps": "So that *part | you're *holding? | it *started as | a *thread of plastic", "gap": 0.2 }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+ "duration": 40.694,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "slide",
+   "dur": 3.5,
+   "gain": 0.25
+  },
+  {
+   "t": 3.02,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 4.097,
+   "type": "whoosh"
+  },
+  {
+   "t": 5.74,
+   "type": "sparkle",
+   "dur": 0.9
+  },
+  {
+   "t": 7.1,
+   "type": "whoosh"
+  },
+  {
+   "t": 8.18,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 8.97,
+   "type": "whoosh"
+  },
+  {
+   "t": 9.17,
+   "type": "slide",
+   "dur": 2.8499999999999988,
+   "gain": 0.4
+  },
+  {
+   "t": 12.12,
+   "type": "whoosh"
+  },
+  {
+   "t": 13.02,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 13.84,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.76,
+   "type": "sizzle",
+   "dur": 2.2,
+   "gain": 0.5
+  },
+  {
+   "t": 17.82,
+   "type": "whoosh"
+  },
+  {
+   "t": 18.02,
+   "type": "sizzle",
+   "dur": 1.4,
+   "gain": 0.35
+  },
+  {
+   "t": 20.34,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 21.315,
+   "type": "whoosh"
+  },
+  {
+   "t": 22.6,
+   "type": "zip",
+   "gain": 0.35
+  },
+  {
+   "t": 23.48,
+   "type": "zip",
+   "gain": 0.35
+  },
+  {
+   "t": 24.02,
+   "type": "zip",
+   "gain": 0.35
+  },
+  {
+   "t": 24.62,
+   "type": "zip",
+   "gain": 0.35
+  },
+  {
+   "t": 25.105,
+   "type": "whoosh"
+  },
+  {
+   "t": 25.205,
+   "type": "slide",
+   "dur": 2.8140000000000027,
+   "gain": 0.3
+  },
+  {
+   "t": 26.52,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 28.119,
+   "type": "whoosh"
+  },
+  {
+   "t": 28.72,
+   "type": "boing",
+   "gain": 0.35
+  },
+  {
+   "t": 30.039,
+   "type": "whoosh"
+  },
+  {
+   "t": 31.78,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 32.811,
+   "type": "whoosh"
+  },
+  {
+   "t": 32.911,
+   "type": "slide",
+   "dur": 1.6,
+   "gain": 0.35
+  },
+  {
+   "t": 34.34,
+   "type": "sparkle",
+   "dur": 0.8
+  },
+  {
+   "t": 35.624,
+   "type": "whoosh"
+  },
+  {
+   "t": 37.64,
+   "type": "slide",
+   "dur": 1,
+   "gain": 0.3
+  },
+  {
+   "t": 38.34,
+   "type": "sparkle",
+   "dur": 0.8,
+   "gain": 0.6
+  }
+ ]
+}
