@@ -1,0 +1,176 @@
+{
+ "note": "Buffer allows 10 scheduled posts at once. Top up daily: schedule every pending post whose dueAt is in the future as slots free up (Instagram reel, share to feed, AI label on, schedulingType automatic, customScheduled). Mark status: scheduled when done.",
+ "posts": [
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-06T12:00:00+05:30",
+   "title": "How Is Tinsel Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-tinsel-is-made.mp4",
+   "text": "The tinsel on your tree is mostly plastic film, given a mirror finish by a layer of aluminum vapor far thinner than a hair. Its edges are cut into strands and the film is spun around a wire. The first tinsel, in 1610, was real silver, which tarnished. Lead came later, until makers stopped using it in the 1970s over the risk to children. This is how it becomes real.\n\n#howitsmade #tinsel #christmas #science #manufacturing",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-07T00:00:00+05:30",
+   "title": "How Is a Snow Globe Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-a-snow-globe-is-made.mp4",
+   "text": "Around 1900, Vienna instrument maker Erwin Perzy was trying to build a brighter lamp for operating rooms. He shone a bulb through a globe of water and added semolina flakes to scatter the light. The lamp never happened. The flakes drifted down like snow instead, and his family still makes snow globes by hand in Vienna, about two hundred thousand a year. This is how it becomes real.\n\n#howitsmade #snowglobe #vienna #christmas #history",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-07T10:00:00+05:30",
+   "title": "Men of Iron · Part 12",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-12.mp4",
+   "text": "A squire in black and yellow laughs at the country boy, until he hears whose son Myles is. Then the doors open, and the Earl walks in.\n\nPart 12 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 13: I Know No Falworth.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-07T12:00:00+05:30",
+   "title": "How Is Cork Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-cork-is-made.mp4",
+   "text": "A wine cork is tree bark. Workers peel it off a living cork oak by hand, and the tree grows it back, ready to be stripped again about nine years later. The first two harvests are too rough for stoppers. The cork in your bottle comes from bark the tree grew back. This is how it becomes real.\n\n#howitsmade #cork #wine #sustainability #newyearseve",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-07T20:00:00+05:30",
+   "title": "Men of Iron · Part 13",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-13.mp4",
+   "text": "He rode all the way to Devlen with his father's letter, and the great Earl only snapped, \"Falworth? I know no Falworth!\" Myles gets his place in the castle, but only for the sake of peace and quiet.\n\nPart 13 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 14: The Last Thread.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-08T00:00:00+05:30",
+   "title": "How Is Decaf Coffee Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-decaf-coffee-is-made.mp4",
+   "text": "Your decaf started out as green coffee beans that had their caffeine washed out before roasting. Steam, solvents, pressurized CO2 or flavor-loaded water pull it free, rinse after rinse. That caffeine isn't thrown away: it's refined into a white powder and sold to soft-drink and drug makers. This is how it becomes real.\n\n#howitsmade #decafcoffee #coffee #caffeine #science",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-08T10:00:00+05:30",
+   "title": "Men of Iron · Part 14",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-14.mp4",
+   "text": "Old Diccon rides off down the road, and the last thread to Myles's old life snaps. \"Dost feel downhearted?\" \"Nay,\" he says, but his throat says otherwise.\n\nPart 14 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 15: Old Bruin.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-08T12:00:00+05:30",
+   "title": "How Is an Aluminum Can Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-an-aluminum-can-is-made.mp4",
+   "text": "In 1884, aluminum cost twice as much as silver. Today it starts as red bauxite, gets cooked into a white powder, then an electric current pulls the oxygen off and leaves liquid metal at the bottom of the smelter. Rolled thin, punched into cups and stretched into a can, it can be back on a store shelf in under four months after you recycle it. This is how it becomes real.\n\n#howitsmade #aluminum #recycling #science #manufacturing",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-08T20:00:00+05:30",
+   "title": "Men of Iron · Part 15",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-15.mp4",
+   "text": "Sir James Lee answers to no one, not even the Earl, and no boy enters his ranks untested. Then the castle smith shows Myles a Milan helmet edged in gold, with something finer still locked in his chest.\n\nPart 15 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 16: The Dance of Death Dagger.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-09T00:00:00+05:30",
+   "title": "How Is Silk Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-silk-is-made.mp4",
+   "text": "One silk cocoon is a single thread, up to about 900 meters long. Silkworms feed on mulberry leaves, then spin a cocoon from one unbroken strand held together by a natural gum. Warm water softens that gum, and the ends of about eight cocoons are reeled together into one thread, which is then woven into cloth. This is how it becomes real.\n\n#howitsmade #silk #sericulture #textiles #howthingsaremade",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-09T10:00:00+05:30",
+   "title": "Men of Iron · Part 16",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-16.mp4",
+   "text": "With seventeen of his forty shillings, Myles buys a Milan dagger engraved with the Dance of Death and gives it to the first friend he has at Devlen. Gascoyne swears to love him as a brother, and warns that knocks here are more plenty than pennies.\n\nPart 16 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 17: Rack Seventeen.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-09T12:00:00+05:30",
+   "title": "How Is Chewing Gum Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-chewing-gum-is-made.mp4",
+   "text": "Your chewing gum may share a material with a bike's inner tube. Gum base began as chicle, the sap of tropical trees. Today it is mostly synthetic, and US food rules permit butyl rubber, the same airtight polymer that holds air in a tube. At the factory the base is melted, mixed with sweeteners and flavor, rolled into a thin sheet, scored into sticks, and pellets get a crunchy candy shell. This is how it becomes real.\n\n#howitsmade #chewinggum #foodscience #howthingsaremade #factory",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-09T20:00:00+05:30",
+   "title": "Men of Iron · Part 17",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-17.mp4",
+   "text": "Myles was brought up to bow to rightful authority and never to tyranny, and at school he proved it on a bullying friar. Now a grim one-eyed knight is watching his every stroke at the posts, and he does not look pleased.\n\nPart 17 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 18: I Fear Not Thee.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-10T00:00:00+05:30",
+   "title": "How Is Bubble Wrap Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-bubble-wrap-is-made.mp4",
+   "text": "In 1957, two inventors sealed two shower curtains together and tried to sell the result as textured wallpaper. Nobody bought it. Greenhouse insulation didn't catch on either. Then IBM used it to protect its new 1401 computers in shipping, and a packing material was born. Today, plastic beads are melted into film, a vacuum drum pulls one sheet into tiny cups, and a second flat sheet seals the air inside. This is how it becomes real.\n\n#howitsmade #bubblewrap #inventions #manufacturing #packaging",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-10T10:00:00+05:30",
+   "title": "Men of Iron · Part 18",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-18.mp4",
+   "text": "Sir James Lee gives Myles one stick and one question: art afeard? His answer earns him a cracked helmet and the attention of the whole castle.\n\nPart 18 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 19: Thirteen Masters.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-10T12:00:00+05:30",
+   "title": "How Are Contact Lenses Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-contact-lenses-are-made.mp4",
+   "text": "In 1961, a Czech chemist named Otto Wichterle built a spinning machine on his kitchen table from a children's construction kit and a bicycle dynamo. On Christmas he used it to make the first soft contact lenses. Today they're cast between two tiny molds, set with light, softened in water, sealed in saline and steam-sterilized. This is how it becomes real.\n\n#howitsmade #contactlenses #inventions #science #manufacturing",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-10T20:00:00+05:30",
+   "title": "Men of Iron · Part 19",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-19.mp4",
+   "text": "Myles swore he would rather die than carry water for the thirteen bachelors who rule Devlen's squires. Then Walter Blunt names him for tomorrow's buckets.\n\nPart 19 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 20: Three Buckets of Water.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  },
+  {
+   "channel": "howitbecomesreal",
+   "channelId": "6b0d94858541f09ecbf76dbb",
+   "dueAt": "2026-12-11T00:00:00+05:30",
+   "title": "How Is Vanilla Made?",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/how-vanilla-is-made.mp4",
+   "text": "Almost every vanilla pod on Earth is pollinated by hand. Outside Mexico the orchid has almost no natural pollinator, and each flower stays open for about a day. In 1841 on Réunion, Edmond Albius, an enslaved twelve-year-old, worked out the method still used today: lift the flap with a bamboo sliver, press the pollen in with a thumb. Then come nine months of growth and months of curing in hot water and sun. This is how it becomes real.\n\n#howitsmade #vanilla #orchid #edmondalbius #foodhistory",
+   "status": "pending"
+  },
+  {
+   "channel": "falworthsaga",
+   "channelId": "6b0a8e768541f09ecbd05d50",
+   "dueAt": "2026-12-11T10:00:00+05:30",
+   "title": "Men of Iron · Part 20",
+   "video": "https://raw.githubusercontent.com/DevOpsSorvanis/built-from-scratch/media/men-of-iron/men-of-iron-part-20.mp4",
+   "text": "He swore he would die before he carried the bachelors' water, and at dawn he was carrying it. One hot-headed answer later, every bachelor in Devlen is his enemy.\n\nPart 20 of Men of Iron, Howard Pyle's 1891 novel of knights, treachery and one boy's long road to justice, told in one-minute episodes.\n\nFollow for Part 21: An Attainted Outlaw.\n\nMen of Iron by Howard Pyle (1891), public domain · Voice: Kokoro TTS (Apache 2.0) · Animation drawn in code.\n\n#MenOfIron #HowardPyle #MedievalHistory #Knights",
+   "status": "pending"
+  }
+ ]
+}
